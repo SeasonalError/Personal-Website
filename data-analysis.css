@@ -80,7 +80,7 @@ sup { font-size: .65em; }
 .motion-button:hover { border-color: var(--accent); }
 .motion-icon { display: inline-block; color: var(--accent); margin-right: .5rem; width: .6rem; }
 .canvas-fallback { position: absolute; top: 45%; width: 100%; text-align: center; font-family: var(--mono); color: var(--accent); }
-.source-strip { display: grid; grid-template-columns: 1.15fr repeat(4, 1fr); align-items: center; gap: 2rem; border-block: 1px solid var(--line); margin-top: 2rem; padding: 1.7rem 0; }
+.source-strip { display: grid; grid-template-columns: 1.15fr 1fr 1fr 1fr; align-items: center; gap: 2rem; border-block: 1px solid var(--line); margin-top: 2rem; padding: 1.7rem 0; }
 .source-strip>.mono { max-width: 190px; color: #a2ad9d; line-height: 1.9; letter-spacing: .045em; }
 .source-strip>span:not(.mono) { display: flex; align-items: baseline; flex-wrap: wrap; gap: .65rem; font-size: 1.1rem; letter-spacing: -.03em; font-weight: 600; }
 .source-strip small { font-size: .75rem; font-weight: 400; letter-spacing: 0; color: #9aab9f; }
@@ -99,8 +99,6 @@ sup { font-size: .65em; }
 .project-card:hover::before { opacity: 1; }
 .project-planets, .project-selection { grid-column: span 7; }
 .project-peak, .project-markets { grid-column: span 5; }
-.project-football { grid-column: span 12; background: radial-gradient(ellipse at 100% 0, #1a3a2155, transparent 55%), linear-gradient(145deg, #131c15 0%, #0e1510 100%); }
-@media (min-width: 901px) { .project-football { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3rem; } .project-football .project-top, .project-football .project-bottom { grid-column: 1 / -1; } .project-football .project-visual { align-self: center; } }
 .project-peak { background: linear-gradient(145deg, #121914 0%, #0d1310 100%); }
 .project-markets { background: linear-gradient(145deg, #172019 0%, #111713 100%); }
 .project-top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .7rem 1rem; }
@@ -225,7 +223,6 @@ html.motion-paused { scroll-behavior: auto; }
   .signal-stage figcaption { flex-wrap: wrap; }
   .signal-stage figcaption>.mono { flex-basis: 100%; max-width: none; }
   .project-card { grid-column: span 6; }
-  .project-football { grid-column: span 12; }
   .project-intro h3 { font-size: 1.85rem; }
   .retention-row { grid-template-columns: 1fr 62px; gap: .4rem; }
   .retention-row .threshold { grid-column: 1 / -1; }
